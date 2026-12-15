@@ -34,16 +34,18 @@
         .corner-object-container {
             mix-blend-mode: lighten;
             opacity: 0;
-            animation: fade-in 4s 1.8s forwards;
+            animation: fade-in 1s 1.8s forwards;
         }
 
         @keyframes fade-in {
             0% {
                 opacity: 0;
+                pointer-events: all;
             }
 
             100% {
                 opacity: 1;
+                pointer-events: all;
             }
         }
 
@@ -110,7 +112,8 @@
             flex-flow: column nowrap;
             justify-content: center;
             opacity: 0;
-            animation: fade-in 4s 1.8s forwards;
+            pointer-events: none;
+            animation: fade-in 1s 1.8s forwards;
         }
 
         .items-row {
@@ -178,12 +181,12 @@
         }
 
         .box-content-twitter-title {
-            color: #4099ff;
+            color: white;
         }
 
         .box-content-twitter {
             color: white;
-            background: #4099ff;
+            background: #000000;
         }
 
         .box-content-arcaea-title {
@@ -201,7 +204,7 @@
 
         .box-content-yt {
             color: #ffffff;
-            background: #ff0000;
+            background: linear-gradient(100deg, #990000, #000099);
         }
 
         .header {
@@ -252,7 +255,7 @@
             width: 100%;
             padding-bottom: 8px;
             opacity: 0;
-            animation: fade-in 4s 1.8s forwards;
+            animation: fade-in 1s 1.8s forwards;
         }
 
         .footer-content {
@@ -291,13 +294,13 @@
         </div>
 
         <div class="title">
-            <img class="title-title" style="animation-delay: 1.7s" src="./name1.png" />
-            <img class="title-title" style="animation-delay: 1.9s" src="./name2.png" />
-            <img class="title-title" style="animation-delay: 2.1s" src="./name3.png" />
-            <img class="title-title" style="animation-delay: 2.2s" src="./name4.png" />
-            <img class="title-title" style="animation-delay: 2.3s" src="./name5.png" />
-            <img class="title-title" style="animation-delay: 2.5s" src="./name6.png" />
-            <img class="title-title" style="animation-delay: 2.7s" src="./name7.png" />
+            <img class="title-title" style="animation-delay: 1.5s" src="./name1.png" />
+            <img class="title-title" style="animation-delay: 1.6s" src="./name2.png" />
+            <img class="title-title" style="animation-delay: 1.7s" src="./name3.png" />
+            <img class="title-title" style="animation-delay: 1.75s" src="./name4.png" />
+            <img class="title-title" style="animation-delay: 1.8s" src="./name5.png" />
+            <img class="title-title" style="animation-delay: 1.9s" src="./name6.png" />
+            <img class="title-title" style="animation-delay: 2.0s" src="./name7.png" />
         </div>
 
         <div class="items">
@@ -306,7 +309,7 @@
 
                 <div class="item">
                     <a class="box-before" href="https://twitter.com/ToasterKoishi">
-                        <div class="box-content box-content-title box-content-twitter-title">Twitter</div>
+                        <div class="box-content box-content-title box-content-twitter-title">X aka Twitter</div>
                         <div class="box-content box-content-hover box-content-twitter">
                             <div class="box-content-title">@ToasterKoishi</div>
                             <div class="box-content-detail">Toaster's daily life</div>
@@ -325,11 +328,11 @@
                 </div>
 
                 <div class="item">
-                    <a class="box-before" href="https://www.youtube.com/c/ToasterKoishi">
-                        <div class="box-content box-content-title box-content-yt-title">YouTube</div>
+                    <a class="box-before" href="https://store.steampowered.com/app/3971950/In_Falsus/">
+                        <div class="box-content box-content-title box-content-yt-title">In Falsus</div>
                         <div class="box-content box-content-hover box-content-yt">
-                            <div class="box-content-title">VTuber Channel</div>
-                            <div class="box-content-detail">Toaster's 2021 independent project</div>
+                            <div class="box-content-title">In Falsus</div>
+                            <div class="box-content-detail">Keyboard + mouse rhythm game, puzzle game, and visual novel for PC</div>
                         </div>
                     </a>
                 </div>
